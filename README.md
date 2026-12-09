@@ -4,7 +4,7 @@ Mini research lab for reproducing and testing research papers — interpretabili
 
 Each study is a self-contained folder with its own `pyproject.toml`, notebooks, and README.
 
-## Mini research and analysis
+## Studies
 
 | Study | Paper | Model | Question | Status |
 |---|---|---|---|---|
