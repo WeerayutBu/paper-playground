@@ -1,6 +1,6 @@
-# Interpretability Research
+# Research Experiment Lab
 
-Mini research lab for reproducing and testing interpretability and mechanistic interpretability (MI) papers on small models.
+Mini research lab for reproducing and testing research papers — interpretability, mechanistic interpretability (MI) analysis, and model components — on small models.
 
 Each study is a self-contained folder with its own `pyproject.toml`, notebooks, and README.
 
