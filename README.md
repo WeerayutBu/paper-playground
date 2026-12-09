@@ -1,4 +1,4 @@
-# Research Experiment Lab
+# Paper Studies Lab
 
 Mini research lab for reproducing and testing research papers — interpretability, mechanistic interpretability (MI) analysis, and model components — on small models.
 
