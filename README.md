@@ -1,4 +1,4 @@
-# Paper Studies Lab
+# Research Sandbox
 
 Mini research lab for reproducing and testing research papers — interpretability, mechanistic interpretability (MI) analysis, and model components — on small models.
 
