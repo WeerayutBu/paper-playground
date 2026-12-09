@@ -2278,7 +2278,7 @@ wheels = [
 ]
 
 [[package]]
-name = "project"
+name = "structural-probe"
 version = "0.1.0"
 source = { virtual = "." }
 dependencies = [
